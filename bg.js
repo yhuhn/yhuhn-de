@@ -13,8 +13,6 @@ The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software. */
 
 const SOURCES = [
-  "https://esm.sh/midori-bg@1.0.3?deps=three@0.150.1",
-  "https://esm.sh/midori-bg@1.0.3?deps=three@0.150.1&bundle",
   "https://cdn.jsdelivr.net/npm/midori-bg@1.0.3/+esm",
 ];
 
@@ -51,7 +49,7 @@ renderer.effects.set(
   }
 );
 
-const image = await loadImage("bg.webp");
+const image = await loadImage("img/bg.webp");
 renderer.setBackground(image);
 
 const particles = renderer.background.particles;

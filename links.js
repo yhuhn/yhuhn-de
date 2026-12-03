@@ -31,7 +31,7 @@ const projects = [
     desc: "Twitch bot written in Go",
     href: "https://github.com/yhuhn/twitch-bot",
     icons: [
-      "go.svg",
+      "img/go.svg",
     ],
   },
   {
@@ -39,8 +39,8 @@ const projects = [
     desc: "This website",
     href: "https://github.com/yhuhn/yhuhn-de",
     icons: [
-      "html5.svg",
-      "javascript.svg",
+      "img/html5.svg",
+      "img/javascript.svg",
     ],
   },
 ];
