@@ -12,15 +12,38 @@
 </head>
 <body>
 <div class="container">
+    <div class="about-container">
+        <div class="about-avatar-wrap">
+            <img class="about-avatar" id="aboutAvatar" alt="Profilbild">
+        </div>
+        <div class="about-info">
+            <div class="about-display" id="aboutDisplay"></div>
+            <div class="about-name" id="aboutName"></div>
+            <span class="about-status" id="aboutStatusDot" data-status="offline" data-tip="Offline" tabindex="0" aria-label="Status">
+                <span class="status-icon i-desktop on" style="--icon-url: url('img/monitor.svg')"></span>
+                <span class="status-icon i-mobile" style="--icon-url: url('img/smartphone.svg')"></span>
+            </span>
+        </div>
+        <div class="about-meta">
+            <div class="time-wrapper">
+                <img src="img/clock.svg" alt="" class="time-icon"><p id="time"></p>
+            </div>
+            <div class="time-wrapper">
+                <img src="img/map-pin.svg" alt="" class="time-icon"><p>Nuremberg, Germany</p>
+            </div>
+        </div>
+    </div>
     <div class="main-row">
-          <div class="links-container" id="linksContainer"></div>
-          <div class="projects-panel">
+        <div class="links-container" id="linksContainer"></div>
+        <div class="projects-panel">
             <div class="projects-grid" id="projectsGrid"></div>
-          </div>
+        </div>
     </div>
 </div>
 <div class="footer-note" id="footerNote">Made with <span class="icon">&#xf004;</span> on <span class="icon">&#xf08c7;</span> by <span class="icon">&#xf1ff;</span> @yhuhn</div>
 <script src="links.js"></script>
+<script src="time.js"></script>
+<script src="dc.js"></script>
 <canvas id="bg"></canvas>
 <script type="module" src="./bg.js" defer></script>
 </body>
