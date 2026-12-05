@@ -348,8 +348,8 @@ html, body {
     }
 
     .about-container {
-            flex-wrap: wrap;
-        }
+        flex-wrap: wrap;
+    }
 
     .about-info {
         flex: 1;
@@ -363,5 +363,11 @@ html, body {
         gap: 5px 10px;
         margin-left: 0;
         margin-top: 10px;
+    }
+
+    .footer-note {
+        width: auto;
+        max-width: 600px;
+        text-wrap: nowrap;
     }
 }
